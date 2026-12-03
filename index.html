@@ -32,7 +32,8 @@ all correspondence with VAST Data, including the twenty-one messages sent betwee
 ## 1. Executive summary
 
 Between 2026-10-25 and 2026-11-07 we conducted an external security assessment of the
-Cosmos Labs environment operated by VAST Data.
+Cosmos Labs environment operated by VAST Data. All access ceased on 2026-11-07; from that date
+until publication no request was made to any VAST Data system, and none has been made since.
 
 **We documented 626 distinct findings. Thirty-eight are Critical and 195 are High severity.**
 
