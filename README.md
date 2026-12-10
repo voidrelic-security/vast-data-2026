@@ -821,9 +821,17 @@ is available to:
 Those three parties receive it first. **If no fix is confirmed by 2027-01-23 — the ninetieth day
 after our first notification of 2026-10-25 — the technical edition is published in full.**
 
-That date is fixed. It does not move for negotiation, and it does not depend on anything VAST
-Data says or does not say. If a fix is confirmed before that date, the corresponding items are
-removed from the technical edition and the rest is still published on the date.
+The date follows from the record. On 2026-12-03, thirty-nine days after first notification, VAST
+Data named its head of security as the technical recipient and supplied his address. Since then no
+technical exchange has taken place. It has not issued a case number for the assessment, has not
+produced the terms of the programme it referred to, has not given the basis for the amounts it
+says it has applied historically, and has not confirmed a fix for any entry. Holding the edition
+indefinitely would make the assessment unverifiable by the people who depend on the platform. The
+date is therefore set, and it is stated here in advance so that it is on the record before it
+takes effect.
+
+If a fix is confirmed before that date, the corresponding items are removed from the technical
+edition and the rest is still published on the date.
 
 ---
 
