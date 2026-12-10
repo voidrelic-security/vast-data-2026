@@ -298,13 +298,13 @@ Z-N233,Medium,Reproduced with retained evidence
 Z-N235,Medium,Reproduced with retained evidence
 Z-N73,Medium,Reproduced with retained evidence
 Z-N75,Medium,Reproduced with retained evidence
-X-新面94,Medium,Reproduced with retained evidence
+X-新面94,Info,Reproduced with retained evidence
 Z-N121,Medium,Reproduced with retained evidence
 Z-N139,Medium,Reproduced with retained evidence
-Z-N15,Medium,Reproduced with retained evidence
-Z-N209,Medium,Reproduced with retained evidence
+Z-N15,High,Reproduced with retained evidence
+Z-N209,Info,Reproduced with retained evidence
 Z-N260,Medium,Reproduced with retained evidence
-Z-N282,Medium,Reproduced with retained evidence
+Z-N282,Info,Reproduced with retained evidence
 Z-N445,Medium,Reproduced with retained evidence
 Z-N449,Medium,Reproduced with retained evidence
 Z-N490,Medium,Reproduced with retained evidence
@@ -330,11 +330,11 @@ X-新面163,Medium,Reproduced with retained evidence
 Z-N132,Medium,Reproduced with retained evidence
 X-复核 P10,Medium,Reproduced with retained evidence
 X-新面124,Medium,Reproduced with retained evidence
-X-新面14,Medium,Reproduced with retained evidence
+X-新面14,Info,Reproduced with retained evidence
 X-新面61,Medium,Reproduced with retained evidence
-X-新面84,Medium,Reproduced with retained evidence
-Z-N130,Medium,Reproduced with retained evidence
-Z-N273,Medium,Reproduced with retained evidence
+X-新面84,High,Reproduced with retained evidence
+Z-N130,High,Reproduced with retained evidence
+Z-N273,High,Reproduced with retained evidence
 X-新面107,Medium,Reproduced with retained evidence
 X-新面155,Medium,Reproduced with retained evidence
 X-新面232,Medium,Reproduced with retained evidence
@@ -383,10 +383,10 @@ Z-N281,Low,Reproduced with retained evidence
 X-新面217,Low,Reproduced with retained evidence
 X-新面17,Low,Reproduced with retained evidence
 Z-N417,Info,Reproduced with retained evidence
-Z-N288,Info,Reproduced with retained evidence
+Z-N288,Low,Reproduced with retained evidence
 Z-N276,Info,Reproduced with retained evidence
 Z-N268,Info,Reproduced with retained evidence
-Z-N287,Info,Reproduced with retained evidence
+Z-N287,Medium,Reproduced with retained evidence
 Z-N103,Info,Reproduced with retained evidence
 Z-N423,Info,Reproduced with retained evidence
 Z-N57,Info,Reproduced with retained evidence
@@ -401,20 +401,20 @@ Z-N122,Info,Reproduced with retained evidence
 Z-N126,Info,Reproduced with retained evidence
 Z-N137,Info,Reproduced with retained evidence
 Z-N14,Info,Reproduced with retained evidence
-Z-N154,Info,Reproduced with retained evidence
+Z-N154,Low,Reproduced with retained evidence
 Z-N158,Info,Reproduced with retained evidence
 Z-N161,Info,Reproduced with retained evidence
 Z-N165,Info,Reproduced with retained evidence
 Z-N174,Info,Reproduced with retained evidence
-Z-N196,Info,Reproduced with retained evidence
+Z-N196,High,Reproduced with retained evidence
 Z-N213,Info,Reproduced with retained evidence
-Z-N214,Info,Reproduced with retained evidence
+Z-N214,Low,Reproduced with retained evidence
 Z-N215,Info,Reproduced with retained evidence
 Z-N226,Info,Reproduced with retained evidence
-Z-N286,Info,Reproduced with retained evidence
+Z-N286,Low,Reproduced with retained evidence
 Z-N50,Info,Reproduced with retained evidence
 Z-N67,Info,Reproduced with retained evidence
-Z-N8,Info,Reproduced with retained evidence
+Z-N8,Medium,Reproduced with retained evidence
 Z-N84,Info,Reproduced with retained evidence
 Z-N85,Info,Reproduced with retained evidence
 Z-N89,Info,Reproduced with retained evidence
@@ -443,7 +443,7 @@ Z-N509,Info,Reproduced with retained evidence
 Z-N111,Info,Reproduced with retained evidence
 Z-N115,Info,Reproduced with retained evidence
 Z-N123,Info,Reproduced with retained evidence
-Z-N182,Info,Reproduced with retained evidence
+Z-N182,Low,Reproduced with retained evidence
 Z-N202,Info,Reproduced with retained evidence
 Z-N206,Info,Reproduced with retained evidence
 Z-N208,Info,Reproduced with retained evidence
@@ -455,14 +455,14 @@ Z-N481,Info,Reproduced with retained evidence
 Z-N487,Info,Reproduced with retained evidence
 Z-N489,Info,Reproduced with retained evidence
 Z-N491,Info,Reproduced with retained evidence
-Z-N492,Info,Reproduced with retained evidence
+Z-N492,Medium,Reproduced with retained evidence
 Z-N493,Info,Reproduced with retained evidence
 Z-N499,Info,Reproduced with retained evidence
 Z-N508,Info,Reproduced with retained evidence
-Z-N189,Info,Reproduced with retained evidence
+Z-N189,Medium,Reproduced with retained evidence
 Z-N217,Info,Reproduced with retained evidence
 Z-N199,Info,Reproduced with retained evidence
-Z-N32,Info,Reproduced with retained evidence
+Z-N32,Low,Reproduced with retained evidence
 Z-N506,Info,Reproduced with retained evidence
 Z-N431,Info,Reproduced with retained evidence
 Z-N452,Info,Reproduced with retained evidence
@@ -479,9 +479,9 @@ Z-N429,Info,Reproduced with retained evidence
 Z-N434,Info,Reproduced with retained evidence
 Z-N448,Info,Reproduced with retained evidence
 Z-N480,Info,Reproduced with retained evidence
-Z-N129,Info,Reproduced with retained evidence
-Z-N148,Info,Reproduced with retained evidence
-Z-N149,Info,Reproduced with retained evidence
+Z-N129,Medium,Reproduced with retained evidence
+Z-N148,Low,Reproduced with retained evidence
+Z-N149,Low,Reproduced with retained evidence
 Z-N225,Info,Reproduced with retained evidence
 Z-N497,Info,Reproduced with retained evidence
 X2-n289,Info,Blocked — access unobtainable
@@ -500,28 +500,28 @@ X3-orloj-08,Info,Closed as not a vulnerability after evaluation
 X3-orloj-09,Info,Closed as not a vulnerability after evaluation
 X3-orloj-10,Info,Closed as not a vulnerability after evaluation
 X3-orloj-11,Info,Closed as not a vulnerability after evaluation
-X3-orloj-12,Info,Blocked — access unobtainable
+X3-orloj-12,Low,Reproduced with retained evidence
 X3-orloj-13,Info,Closed as not a vulnerability after evaluation
 X3-orloj-14,Info,Closed as not a vulnerability after evaluation
 X3-orloj-15,Info,Closed as not a vulnerability after evaluation
 X3-orloj-16,Info,Closed as not a vulnerability after evaluation
-X3-orloj-17,Info,Blocked — access unobtainable
+X3-orloj-17,Low,Reproduced with retained evidence
 X3-orloj-18,Info,Closed as not a vulnerability after evaluation
-X3-orloj-19,Info,Blocked — access unobtainable
-X3-orloj-21,Info,Blocked — access unobtainable
-X3-orloj-22,Info,Blocked — access unobtainable
-X3-orloj-23,Info,Blocked — access unobtainable
-X3-orloj-24,Info,Blocked — access unobtainable
+X3-orloj-19,Low,Reproduced with retained evidence
+X3-orloj-21,Low,Reproduced with retained evidence
+X3-orloj-22,Medium,Reproduced with retained evidence
+X3-orloj-23,Low,Reproduced with retained evidence
+X3-orloj-24,Low,Reproduced with retained evidence
 X3-orloj-27,Low,Reproduced with retained evidence
 X3-orloj-29,Info,Closed as not a vulnerability after evaluation
 X3-orloj-30,Info,Closed as not a vulnerability after evaluation
-X3-orloj-31,Info,Blocked — access unobtainable
-X3-orloj-32,Info,Blocked — access unobtainable
-X3-orloj-33,Info,Blocked — access unobtainable
-X3-orloj-34,Info,Blocked — access unobtainable
+X3-orloj-31,Low,Reproduced with retained evidence
+X3-orloj-32,Medium,Reproduced with retained evidence
+X3-orloj-33,Low,Reproduced with retained evidence
+X3-orloj-34,Medium,Reproduced with retained evidence
 X3-orloj-35,Info,Closed as not a vulnerability after evaluation
 X3-orloj-36,Info,Closed as not a vulnerability after evaluation
-X3-orloj-37,Info,Blocked — access unobtainable
+X3-orloj-37,Medium,Reproduced with retained evidence
 X3-orloj-38,Info,Closed as not a vulnerability after evaluation
 X3-orloj-39,Info,Closed as not a vulnerability after evaluation
 X3-orloj-40,Info,Closed as not a vulnerability after evaluation
@@ -577,7 +577,7 @@ Z-N553,Info,Reproduced with retained evidence
 Z-N554,Info,Reproduced with retained evidence
 Z-N555,Info,Reproduced with retained evidence
 Z-N556,Low,Reproduced with retained evidence
-Z-N557,Info,Reproduced with retained evidence
+Z-N557,Medium,Reproduced with retained evidence
 Z-N558,High,Reproduced with retained evidence
 Z-N559,High,Reproduced with retained evidence
 Z-N561,Info,Reproduced with retained evidence
@@ -608,7 +608,7 @@ Z-N585,Info,Reproduced with retained evidence
 Z-N586,Info,Reproduced with retained evidence
 Z-N587,Medium,Reproduced with retained evidence
 Z-N588,Medium,Reproduced with retained evidence
-Z-N589,High,Reproduced with retained evidence
+Z-N589,Info,Closed as not a vulnerability after evaluation
 Z-N590,High,Reproduced with retained evidence
 Z-N591,Info,Reproduced with retained evidence
 Z-N592,Medium,Reproduced with retained evidence
@@ -621,7 +621,7 @@ Z-N598,Medium,Reproduced with retained evidence
 Z-N599,Medium,Reproduced with retained evidence
 Z-N601,Info,Reproduced with retained evidence
 Z-N602,Medium,Reproduced with retained evidence
-Z-N603,High,Reproduced with retained evidence
-Z-N604,Medium,Reproduced with retained evidence
+Z-N603,Info,Closed as not a vulnerability after evaluation
+Z-N604,Info,Closed as not a vulnerability after evaluation
 Z-N605,Low,Reproduced with retained evidence
 Z-N606,Info,Reproduced with retained evidence
