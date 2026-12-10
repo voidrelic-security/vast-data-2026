@@ -197,7 +197,7 @@ worth reading:
 
 The unit of counting is a **root cause**, not an HTTP response. Where the same weakness appears
 at many endpoints, it is recorded once with an instance count in its evidence field. 4 rows in
-our ledger are duplicate children of a parent finding and are counted at $0. 30 findings were
+our ledger are duplicate children of a parent finding and are not counted separately. 30 findings were
 evaluated and closed as not vulnerabilities after re-testing, and are not counted. 13 could not
 be completed and are recorded as blocked.
 
