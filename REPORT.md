@@ -4,7 +4,7 @@
 **Publication date:** 2026-12-03
 **Target:** `thecosmoslabs.com` and its subdomains (VAST Data's Cosmos Labs environment)
 **Contact:** security@voidrelic.org
-**Version:** 1.0 (frozen 2026-12-03T00:00Z)
+**Version:** 1.1 (2026-12-10: §6 states the technical-edition publication date)
 
 ---
 
@@ -21,7 +21,8 @@ found, and what the business consequence is**. It deliberately does **not** cont
 
 Section 6 explains the redaction rules and why they exist. A complete technical edition, with
 reproduction steps and raw evidence, exists and is available to VAST Data, to the affected
-tenants, and to any regulator with jurisdiction. It is not published.
+tenants, and to any regulator with jurisdiction. It is not published today. Section 6 states the
+date on which it will be.
 
 Every finding in this report carries an identifier. The identifiers are stable and were used in
 all correspondence with VAST Data, including the twenty-one messages sent between
@@ -817,7 +818,12 @@ is available to:
 - any tenant named in the private edition, on proof of tenancy;
 - any regulator with jurisdiction over VAST Data or over an affected tenant.
 
-It goes to those three parties, and to no one else.
+Those three parties receive it first. **If no fix is confirmed by 2027-01-23 — the ninetieth day
+after our first notification of 2026-10-25 — the technical edition is published in full.**
+
+That date is fixed. It does not move for negotiation, and it does not depend on anything VAST
+Data says or does not say. If a fix is confirmed before that date, the corresponding items are
+removed from the technical edition and the rest is still published on the date.
 
 ---
 
